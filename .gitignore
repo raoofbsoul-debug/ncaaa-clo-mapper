@@ -7,3 +7,4 @@ outputs/
 results/
 wandb/
 .ipynb_checkpoints/
+data/test.jsonl data/train.jsonl
