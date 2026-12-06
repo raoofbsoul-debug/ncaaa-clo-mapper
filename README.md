@@ -82,6 +82,7 @@ python src/evaluate.py \
 ```bash
 python src/app.py --adapter_path outputs/qwen2.5-3b-ncaaa-r8
 ```
+![NCAAA CLO Mapper Gradio Demo](assets/gradio_demo.png)
 
 ## Experimental Results (Template)
 *Evaluated on the held-out 56-sample stratified test split (max_seq_length = 1024, 4-bit NF4 quantization with bfloat16 compute on an NVIDIA GeForce RTX 4080 Laptop GPU, 12 GB VRAM):*
